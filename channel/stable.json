@@ -5,10 +5,10 @@
   "gameBuild": "42.23.0",
   "modCount": 490,
   "workshopCount": 445,
-  "publishedAt": "2026-12-21T18:45:34Z",
+  "publishedAt": "2026-12-21T18:47:27Z",
   "packageName": "votd-update.zip",
   "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.18/votd-update.zip",
-  "sha256": "7d01554473b5bd1b818b0ddc3a5d1c8fcb70d5a2c332a80c996873ae02b3e59e",
-  "sizeBytes": 81340,
+  "sha256": "d447fef0cecb131037a9873c170dfb790c83d87084f7bf8feb4ced2a8409f181",
+  "sizeBytes": 81607,
   "notes": "VOTD 4.0 v7.18: панель «Моды Steam» в лаунчере — видно, какие из 445 Workshop-модов установлены, а на какие нужно подписаться; поиск и переход в Steam. Состав прежний: 490 модов / 445 Workshop (EFL Fixed Boss Encounters)."
 }
