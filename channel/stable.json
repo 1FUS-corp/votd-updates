@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "7.15",
+  "version": "7.16",
   "gameBuild": "42.23.0",
   "modCount": 473,
   "workshopCount": 428,
-  "publishedAt": "2026-12-21T16:36:09Z",
+  "publishedAt": "2026-12-21T16:48:41Z",
   "packageName": "votd-update.zip",
-  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.15/votd-update.zip",
-  "sha256": "4576d2e47d97c47e9aee10db6b52fa6bbf15d7a537be04b2c946dec09ff7518d",
-  "sizeBytes": 52773,
-  "notes": "Initial VOTD 4.0 stable client package"
+  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.16/votd-update.zip",
+  "sha256": "3e29923c44785a6b6911b485ba0d593dd8cef77e5f01e21fd170272d74602b29",
+  "sizeBytes": 60136,
+  "notes": "VOTD 4.0 v7.16: EXE launcher with refreshed interface"
 }
