@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "7.16",
+  "version": "7.17",
   "gameBuild": "42.23.0",
-  "modCount": 473,
-  "workshopCount": 428,
-  "publishedAt": "2026-12-21T16:48:41Z",
+  "modCount": 490,
+  "workshopCount": 445,
+  "publishedAt": "2026-12-21T18:10:03Z",
   "packageName": "votd-update.zip",
-  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.16/votd-update.zip",
-  "sha256": "3e29923c44785a6b6911b485ba0d593dd8cef77e5f01e21fd170272d74602b29",
-  "sizeBytes": 60136,
-  "notes": "VOTD 4.0 v7.16: EXE launcher with refreshed interface"
+  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.17/votd-update.zip",
+  "sha256": "e636638bad8aacadb6f61c8a294928cbc1babaf3420e1121ec2f2b51d556f48b",
+  "sizeBytes": 65922,
+  "notes": "VOTD 4.0 v7.17: 25 боссов в ключевых точках (EFL Fixed Boss Encounters); 490 модов / 445 Workshop."
 }
