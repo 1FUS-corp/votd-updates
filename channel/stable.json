@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "7.17",
+  "version": "7.18",
   "gameBuild": "42.23.0",
   "modCount": 490,
   "workshopCount": 445,
-  "publishedAt": "2026-12-21T18:11:41Z",
+  "publishedAt": "2026-12-21T18:45:34Z",
   "packageName": "votd-update.zip",
-  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.17/votd-update.zip",
-  "sha256": "babae7a32047be036bf7c19a46a8109fd0aee1de8f3f26af104f356c9a75a89a",
-  "sizeBytes": 65925,
-  "notes": "VOTD 4.0 v7.17: 25 боссов в ключевых точках (EFL Fixed Boss Encounters); 490 модов / 445 Workshop."
+  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.18/votd-update.zip",
+  "sha256": "7d01554473b5bd1b818b0ddc3a5d1c8fcb70d5a2c332a80c996873ae02b3e59e",
+  "sizeBytes": 81340,
+  "notes": "VOTD 4.0 v7.18: панель «Моды Steam» в лаунчере — видно, какие из 445 Workshop-модов установлены, а на какие нужно подписаться; поиск и переход в Steam. Состав прежний: 490 модов / 445 Workshop (EFL Fixed Boss Encounters)."
 }
