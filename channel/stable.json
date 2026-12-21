@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "7.19",
+  "version": "7.20",
   "gameBuild": "42.23.0",
   "modCount": 490,
   "workshopCount": 445,
-  "publishedAt": "2026-12-21T19:01:43Z",
+  "publishedAt": "2026-12-21T19:15:33Z",
   "packageName": "votd-update.zip",
-  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.19/votd-update.zip",
-  "sha256": "af335c2c47f567e229360fe24e0010639b58d90f4d6ee05a2002065052ab4059",
-  "sizeBytes": 82092,
-  "notes": "VOTD 4.0 v7.19: исправлен запуск «Подготовить клиент» на ПК без диска E: (apply-laptop.ps1 и fix-zombiebuddy.ps1); лаунчер корректно показывает код выхода. Панель «Моды Steam» и состав 490 модов / 445 Workshop без изменений."
+  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.20/votd-update.zip",
+  "sha256": "cb9ae4bfa037f76aa21aeeb13d7b66f337bfebb880dc74854b39914b1c5980f9",
+  "sizeBytes": 85713,
+  "notes": "VOTD 4.0 v7.20: кнопка «Проверить обновления» для Workshop-модов — статус «Требуется обновление», фильтр «Обновления (N)» и переход в «Загрузки» Steam; состав 490 модов / 445 Workshop без изменений."
 }
