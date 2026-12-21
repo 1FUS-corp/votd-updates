@@ -1,14 +1,14 @@
 {
-  "schemaVersion": 1,
-  "channel": "stable",
-  "version": "7.20",
-  "gameBuild": "42.23.0",
-  "modCount": 490,
-  "workshopCount": 445,
-  "publishedAt": "2026-12-21T19:15:33Z",
-  "packageName": "votd-update.zip",
-  "packageUrl": "https://github.com/1FUS-corp/votd-updates/releases/download/v7.20/votd-update.zip",
-  "sha256": "cb9ae4bfa037f76aa21aeeb13d7b66f337bfebb880dc74854b39914b1c5980f9",
-  "sizeBytes": 85713,
-  "notes": "VOTD 4.0 v7.20: кнопка «Проверить обновления» для Workshop-модов — статус «Требуется обновление», фильтр «Обновления (N)» и переход в «Загрузки» Steam; состав 490 модов / 445 Workshop без изменений."
+    "schemaVersion":  1,
+    "channel":  "stable",
+    "version":  "7.21",
+    "gameBuild":  "42.23.0",
+    "modCount":  490,
+    "workshopCount":  445,
+    "publishedAt":  "2026-12-21T19:40:55Z",
+    "packageName":  "votd-update.zip",
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.21/votd-update.zip",
+    "sha256":  "5d9b216e7429bb247c864cc9d84456d38bf186b7b5ab37d5d458a93d49bc1637",
+    "sizeBytes":  94051,
+    "notes":  "VOTD 4.0 v7.21: один самообновляемый VOTD-Launcher.exe — сам скачивает и устанавливает пакет по HTTPS (SHA-256), обновляет себя и файлы в %LOCALAPPDATA%\\VOTDLauncher\\app, после обновления автоматически готовит клиент. Папка pz-optimized рядом, версионные runtime-папки и ручная распаковка не нужны. Состав 490 модов / 445 Workshop без изменений."
 }
