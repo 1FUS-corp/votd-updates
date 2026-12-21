@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.21",
+    "version":  "7.22",
     "gameBuild":  "42.23.0",
     "modCount":  490,
     "workshopCount":  445,
-    "publishedAt":  "2026-12-21T19:40:55Z",
+    "publishedAt":  "2026-12-21T23:26:34Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.21/votd-update.zip",
-    "sha256":  "5d9b216e7429bb247c864cc9d84456d38bf186b7b5ab37d5d458a93d49bc1637",
-    "sizeBytes":  94051,
-    "notes":  "VOTD 4.0 v7.21: один самообновляемый VOTD-Launcher.exe — сам скачивает и устанавливает пакет по HTTPS (SHA-256), обновляет себя и файлы в %LOCALAPPDATA%\\VOTDLauncher\\app, после обновления автоматически готовит клиент. Папка pz-optimized рядом, версионные runtime-папки и ручная распаковка не нужны. Состав 490 модов / 445 Workshop без изменений."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.22/votd-update.zip",
+    "sha256":  "8f768843b0648447e49dc974280348ad568008b31a4912a1100fd960109c55f2",
+    "sizeBytes":  119678,
+    "notes":  "VOTD 4.0 v7.22: универсальный лаунчер — читает активные Mods= и WorkshopItems= из INI сервера хоста, публикует профиль в GitHub и автоматически применяет его у друзей (default.txt, одобрения ZombieBuddy, недостающие Workshop-моды). Состав по умолчанию 490 модов / 445 Workshop без изменений."
 }
