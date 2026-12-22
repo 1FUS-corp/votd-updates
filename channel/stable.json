@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.22",
+    "version":  "7.23",
     "gameBuild":  "42.23.0",
     "modCount":  490,
     "workshopCount":  445,
-    "publishedAt":  "2026-12-21T23:26:34Z",
+    "publishedAt":  "2026-12-22T15:24:54Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.22/votd-update.zip",
-    "sha256":  "8f768843b0648447e49dc974280348ad568008b31a4912a1100fd960109c55f2",
-    "sizeBytes":  119678,
-    "notes":  "VOTD 4.0 v7.22: универсальный лаунчер — читает активные Mods= и WorkshopItems= из INI сервера хоста, публикует профиль в GitHub и автоматически применяет его у друзей (default.txt, одобрения ZombieBuddy, недостающие Workshop-моды). Состав по умолчанию 490 модов / 445 Workshop без изменений."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.23/votd-update.zip",
+    "sha256":  "be01b670ddb26e2157551099bc5dca92faaba71f995a110edd00bbbd6e4a5793",
+    "sizeBytes":  119892,
+    "notes":  "VOTD Server Sync v7.23: лаунчер переименован в VOTD Server Sync; исправлена ложная проверка «Project Zomboid уже запущен» — выделенный сервер (java.exe GameServer) больше не считается клиентом игры, поэтому «Запустить игру» и «Подготовить клиент» работают на ПК хоста при запущенном сервере. Состав 490 модов / 445 Workshop без изменений."
 }
