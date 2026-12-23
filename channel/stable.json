@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.26",
+    "version":  "7.27",
     "gameBuild":  "42.23.0",
-    "modCount":  494,
-    "workshopCount":  448,
-    "publishedAt":  "2026-12-23T18:04:15Z",
+    "modCount":  500,
+    "workshopCount":  453,
+    "publishedAt":  "2026-12-23T22:58:32Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.26/votd-update.zip",
-    "sha256":  "f28fdf6d96553b33115b9fb8ca5dab5f015d615f59d21ebd0302392a4a0528a3",
-    "sizeBytes":  122975,
-    "notes":  "VOTD Server Sync v7.26: добавлен Lugli - Optimizations (Workshop 3790863696) — клиентская оптимизация FPS без изменения визуала (windgate + roomindex через ZombieBuddy; zextents/chunklua отключены для совместимости с PzPerformanceFixes). Активный профиль: 494 мода / 448 Workshop. Серверный старт ускорен PZRemedy."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.27/votd-update.zip",
+    "sha256":  "64d4912323aa554686ab29440636c81ee426b1b02c916a52c2b37f141af79d5a",
+    "sizeBytes":  124582,
+    "notes":  "VOTD Server Sync v7.27: добавлены Neat Building, Neat Crafting, Repairable Windows, Zomboid Rich Presence и Training Target (+ Viewpoint-модели); исправлен ложный блок «Сначала полностью закрой Project Zomboid» из-за мёртвого процесса ProjectZomboid64.exe. Активный профиль: 500 модов / 453 Workshop."
 }
