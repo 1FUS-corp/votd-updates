@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "serverName":  "ViewpointLean",
     "gameBuild":  "42.23.0",
-    "updatedAt":  "2026-12-23T18:03:44Z",
+    "updatedAt":  "2026-12-23T22:58:04Z",
     "source":  "server-ini",
     "sourceUrl":  "",
     "mods":  [
@@ -156,6 +156,8 @@
                  "NeatUI_Framework",
                  "Neat_Rocco",
                  "NeatUI_Mechanics",
+                 "Neat_Building",
+                 "Neat_Crafting",
                  "NicksSledgehammerFix",
                  "PlaceAnywhereMod",
                  "PAR",
@@ -163,6 +165,7 @@
                  "ProjectViewpointShelves",
                  "ProjectWriting",
                  "RepairWallCracks_B42",
+                 "RepairableWindows",
                  "RusticApocalypse",
                  "SMBStreetNames",
                  "SkullysZombieCollision",
@@ -499,7 +502,10 @@
                  "BritasArmorPackB42",
                  "ChapiEFLFixedBosses",
                  "ModernFirearmsSystem",
-                 "MFS_community_fix"
+                 "MFS_community_fix",
+                 "ZomboidRichPresence",
+                 "batman_TrainingTarget",
+                 "batman_TrainingTargetViewpoint"
              ],
     "workshopItems":  [
                           "3619862853",
@@ -949,9 +955,14 @@
                           "3780151182",
                           "3843880574",
                           "3843945700",
-                          "3790863696"
+                          "3790863696",
+                          "3536052310",
+                          "3502080466",
+                          "3378304610",
+                          "3785376350",
+                          "3810261246"
                       ],
-    "modCount":  494,
-    "workshopCount":  448,
-    "profileHash":  "3e47f619b7adf066524ce45d01938024da31a4f14a189d6dcd20f4a2cc31ee37"
+    "modCount":  500,
+    "workshopCount":  453,
+    "profileHash":  "6934957b4f7ca546b9ebb61fb7e232f2fdfd4fe824fda2b1fd89998a851c2705"
 }
