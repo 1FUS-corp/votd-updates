@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.24",
+    "version":  "7.25",
     "gameBuild":  "42.23.0",
-    "modCount":  490,
-    "workshopCount":  445,
-    "publishedAt":  "2026-12-22T15:35:58Z",
+    "modCount":  493,
+    "workshopCount":  447,
+    "publishedAt":  "2026-12-23T04:42:28Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.24/votd-update.zip",
-    "sha256":  "71554389c2fbbce3d9c8a34ede86864f8f55d5baf3b7d36cd9cd2a3b4011f64e",
-    "sizeBytes":  120567,
-    "notes":  "VOTD Server Sync v7.24: apply-laptop.ps1 применяет стартовый пресет Viewpoint Low/Lanczos только один раз на новой установке; повторные «Подготовить клиент», смена профиля сервера и автообновления больше не сбрасывают пользовательские настройки Viewpoint (graphics.preset, фильтры, pack.default.* и др.). Состав 490 модов / 445 Workshop без изменений."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.25/votd-update.zip",
+    "sha256":  "ca97dd146a3287c5846f6cac605ff53b3d1c5e387c1d64a53b6a68b7f12faed1",
+    "sizeBytes":  120911,
+    "notes":  "VOTD Server Sync v7.25: добавлены Car Battery Charger Framework (CbcFrameworkMain, CbcFrameworkVP; Workshop 3843880574) и Car Battery Charger 3D Model (Cbc3DModelFix; Workshop 3843945700) — зарядник автомобильного аккумулятора теперь видимый в Viewpoint. Активный профиль сервера: 493 мода / 447 Workshop. Друзьям нужно подписаться на два новых Workshop-предмета и обновить лаунчер."
 }
