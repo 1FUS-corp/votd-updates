@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.25",
+    "version":  "7.26",
     "gameBuild":  "42.23.0",
-    "modCount":  493,
-    "workshopCount":  447,
-    "publishedAt":  "2026-12-23T04:42:28Z",
+    "modCount":  494,
+    "workshopCount":  448,
+    "publishedAt":  "2026-12-23T18:04:15Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.25/votd-update.zip",
-    "sha256":  "ca97dd146a3287c5846f6cac605ff53b3d1c5e387c1d64a53b6a68b7f12faed1",
-    "sizeBytes":  120911,
-    "notes":  "VOTD Server Sync v7.25: добавлены Car Battery Charger Framework (CbcFrameworkMain, CbcFrameworkVP; Workshop 3843880574) и Car Battery Charger 3D Model (Cbc3DModelFix; Workshop 3843945700) — зарядник автомобильного аккумулятора теперь видимый в Viewpoint. Активный профиль сервера: 493 мода / 447 Workshop. Друзьям нужно подписаться на два новых Workshop-предмета и обновить лаунчер."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.26/votd-update.zip",
+    "sha256":  "f28fdf6d96553b33115b9fb8ca5dab5f015d615f59d21ebd0302392a4a0528a3",
+    "sizeBytes":  122975,
+    "notes":  "VOTD Server Sync v7.26: добавлен Lugli - Optimizations (Workshop 3790863696) — клиентская оптимизация FPS без изменения визуала (windgate + roomindex через ZombieBuddy; zextents/chunklua отключены для совместимости с PzPerformanceFixes). Активный профиль: 494 мода / 448 Workshop. Серверный старт ускорен PZRemedy."
 }
