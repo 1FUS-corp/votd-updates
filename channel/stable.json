@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.27",
+    "version":  "7.28",
     "gameBuild":  "42.23.0",
     "modCount":  500,
     "workshopCount":  453,
-    "publishedAt":  "2026-12-23T22:58:32Z",
+    "publishedAt":  "2026-12-24T00:48:56Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.27/votd-update.zip",
-    "sha256":  "64d4912323aa554686ab29440636c81ee426b1b02c916a52c2b37f141af79d5a",
-    "sizeBytes":  124582,
-    "notes":  "VOTD Server Sync v7.27: добавлены Neat Building, Neat Crafting, Repairable Windows, Zomboid Rich Presence и Training Target (+ Viewpoint-модели); исправлен ложный блок «Сначала полностью закрой Project Zomboid» из-за мёртвого процесса ProjectZomboid64.exe. Активный профиль: 500 модов / 453 Workshop."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.28/votd-update.zip",
+    "sha256":  "8e2f4fae2a030b4846c2c0566b1b6bd0ec0c566790b2d700f7ddfa8c79e4eeb8",
+    "sizeBytes":  125882,
+    "notes":  "VOTD Server Sync v7.28: лаунчер обновляет профиль сервера без перезапуска (проверка обновлений, «Моды Steam», «Подготовить клиент»); повторные попытки загрузки профиля, выбор более свежего из кэша/встроенного, пустые папки Workshop считаются отсутствующими. Профиль сервера без изменений: 500 модов / 453 Workshop."
 }
