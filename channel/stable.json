@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.31",
+    "version":  "7.32",
     "gameBuild":  "42.23.0",
-    "modCount":  501,
-    "workshopCount":  454,
-    "publishedAt":  "2026-12-24T21:33:56Z",
+    "modCount":  502,
+    "workshopCount":  455,
+    "publishedAt":  "2026-12-24T23:48:55Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.31/votd-update.zip",
-    "sha256":  "bfa3b238ebd96c3cbdf0cd28204d1bc875d7b4d15caacdaf9dd285f0665d2ff1",
-    "sizeBytes":  126307,
-    "notes":  "VOTD Server Sync v7.31: серверный фикс SyncItemModDataPacket NPE — сервер больше не синхронизирует modData предметов из вложенных сумок/контейнеров, из-за чего клиент получал ошибки при работе с рюкзаками и транспортом. Профиль без изменений: 501 мод / 454 Workshop."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.32/votd-update.zip",
+    "sha256":  "cecbb7540a9e17241e0355e2748b6b7ee1d01b0e78bb98ac931f470e3285b777",
+    "sizeBytes":  127275,
+    "notes":  "VOTD Server Sync v7.32: добавлен Nested Containers B42 (NestedContainersB42, Workshop 3831336014) — можно открывать и переносить предметы из сумок внутри багажников, ящиков и трупов; исправлен конфликт Common Sense и More Car Features при вскрытии багажника ломом. Состав: 502 мода / 455 Workshop."
 }
