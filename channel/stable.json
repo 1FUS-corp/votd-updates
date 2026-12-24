@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.29",
+    "version":  "7.30",
     "gameBuild":  "42.23.0",
-    "modCount":  500,
-    "workshopCount":  453,
-    "publishedAt":  "2026-12-24T15:04:03Z",
+    "modCount":  501,
+    "workshopCount":  454,
+    "publishedAt":  "2026-12-24T17:29:00Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.29/votd-update.zip",
-    "sha256":  "23e89111d2195ebc3a518cc3141950083e5e8db94527a04837a83f0497dde0e5",
-    "sizeBytes":  125144,
-    "notes":  "VOTD Server Sync v7.29: исправлены обвесы (Modern Firearms System и community fix загружаются до AttachmentsUI) и зависающие предметы (в Guns of Marz отключена подмена ванильных стволов, патронов и обвесов); состав сборки без изменений: 500 модов / 453 Workshop."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.30/votd-update.zip",
+    "sha256":  "58fd42d561365bfc9159c6dcd71be9e31e4ef32b1f2285120bf68af470d03c87",
+    "sizeBytes":  126075,
+    "notes":  "VOTD Server Sync v7.30: добавлен [ARCHIVE] Immersive Medicine B42 (iMeds42, Workshop 3807931535) — расширенная медицина для Build 42 (кровь, препараты, раны, ампутации, протезы, черты; мультиплеер). Сборка: 501 мод / 454 Workshop; включены исправления v7.29 по обвесам и Guns of Marz."
 }
