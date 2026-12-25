@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.33",
+    "version":  "7.34",
     "gameBuild":  "42.23.0",
     "modCount":  502,
     "workshopCount":  455,
-    "publishedAt":  "2026-12-25T16:51:48Z",
+    "publishedAt":  "2026-12-25T18:22:40Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.33/votd-update.zip",
-    "sha256":  "89807125e41437f486b4683537c00b619cac512fc07402a31f120ff81c8c5fbf",
-    "sizeBytes":  127853,
-    "notes":  "VOTD Server Sync v7.33: лаунчер проверяет подписку Steam по appworkshop_108600.acf, а не только наличие папки Workshop — мод с файлами на диске, но без подписки Steam, показывается в «Нужно подписаться» с кнопкой «Подписаться в Steam». Профиль без изменений: 502 мода / 455 Workshop."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.34/votd-update.zip",
+    "sha256":  "2fa55be0b58f7c18abb470e22f4a6e21fd64127ba70521f76a0856e352d9d764",
+    "sizeBytes":  129074,
+    "notes":  "VOTD Server Sync v7.34: исправлены обвесы Gunworks (универсальные обвесы теперь применяются на сервере через VOTDPartSync и сохраняются после перезахода) и включено автосохранение мира каждые 2 минуты, чтобы не терялись метки на карте. Профиль без изменений: 502 мода / 455 Workshop."
 }
