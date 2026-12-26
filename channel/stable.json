@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.36",
+    "version":  "7.37",
     "gameBuild":  "42.23.0",
-    "modCount":  521,
-    "workshopCount":  474,
-    "publishedAt":  "2026-12-26T16:04:15Z",
+    "modCount":  527,
+    "workshopCount":  475,
+    "publishedAt":  "2026-12-26T16:31:00Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.36/votd-update.zip",
-    "sha256":  "923fe061c9437cfb22abe8f6d9d756d077bbe0aae48807f4d8dc3e9cc9b6287d",
-    "sizeBytes":  134558,
-    "notes":  "VOTD v7.36: 521 мод / 474 Workshop — HHNR (орда на 10-й день и каждые 10 дней в 14:00), Viewpoint Vanilla Models, Readable HottieZ + RU, без Project Pinpoint; чистый мир после сброса, ночь короче, вода/свет 0-30 / 14-30 дней."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.37/votd-update.zip",
+    "sha256":  "af3e3801fedd505491a0790392c694ea4a37dc1e30cbed004818235446f3ea6b",
+    "sizeBytes":  134612,
+    "notes":  "VOTD v7.37: 527 модов / 475 Workshop — возвращены лица и детали тела (TombBodyCustom, AddSlopFaces/Male, SPNCCDetails+HD, JunnPiercing); текстуры Tomb NUDE; остальное как в v7.36."
 }
