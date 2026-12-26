@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.35",
+    "version":  "7.36",
     "gameBuild":  "42.23.0",
-    "modCount":  502,
-    "workshopCount":  455,
-    "publishedAt":  "2026-12-25T20:06:18Z",
+    "modCount":  521,
+    "workshopCount":  474,
+    "publishedAt":  "2026-12-26T16:04:15Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.35/votd-update.zip",
-    "sha256":  "89951380ad2e17835af0a305066aeab2c301c9ca3c29d25eca8a5aaf4fdf58bf",
-    "sizeBytes":  130274,
-    "notes":  "VOTD Server Sync v7.35: исправлены промахи — в VTF (Gunfighter 2.0) отключена опция «Shots from the muzzle» (muzzleShots=false), которая трассировала пулю от 3D-дула по каналу ствола/с нулём 50 м и уводила её почти на метр от перекрестия; apply-laptop.ps1 теперь сам выставляет muzzleShots=false. В Project Pinpoint на сервере включены Multiplayer Gunplay и Extended Multiplayer Range. Профиль без изменений: 502 мода / 455 Workshop."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.36/votd-update.zip",
+    "sha256":  "923fe061c9437cfb22abe8f6d9d756d077bbe0aae48807f4d8dc3e9cc9b6287d",
+    "sizeBytes":  134558,
+    "notes":  "VOTD v7.36: 521 мод / 474 Workshop — HHNR (орда на 10-й день и каждые 10 дней в 14:00), Viewpoint Vanilla Models, Readable HottieZ + RU, без Project Pinpoint; чистый мир после сброса, ночь короче, вода/свет 0-30 / 14-30 дней."
 }
