@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.42",
+    "version":  "7.43",
     "gameBuild":  "42.23.0",
-    "modCount":  537,
-    "workshopCount":  483,
-    "publishedAt":  "2026-12-26T23:01:47Z",
+    "modCount":  536,
+    "workshopCount":  482,
+    "publishedAt":  "2026-12-26T23:29:20Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.42/votd-update.zip",
-    "sha256":  "873c952bfa5801981106c725de0bbb3720d988b57819c96e542542728ce78ce3",
-    "sizeBytes":  136096,
-    "notes":  "VOTD v7.42: 537 модов / 483 Workshop — Hotsco\u0027s New Body + EX (слайдер размера груди 0–100, физика, Viewpoint; JAR HNBZombieBuddyMorph.jar одобрить в ZombieBuddy), HNBwithVOE + HNBwithVGE, Take A Bath And Shower (+DepthMap fix), клиентские ProjectReflectionsNightly/ReflectionEnabler, ViewpointWindSway, ViewpointDeepWater, WaterPhysicality. HNBBritaArmor не включён: требует BritasArmorPackB42released, который конфликтует со старым BritasArmorPackB42, нужным для ChapiEFLFixedBosses (EFL-боссы)."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.43/votd-update.zip",
+    "sha256":  "348b1d945d8bed0206694f3660189f2a8826f6fe0e169109fef75f546d4cc335",
+    "sizeBytes":  135945,
+    "notes":  "VOTD v7.43: 536 модов / 482 Workshop — отключён YouAreHere1993 (You Are Here: The 1993 Atlas): карта снова стандартная и открывается по мере исследования. Остальное как в v7.42 (Hotsco\u0027s New Body + EX, HNBwithVOE/HNBwithVGE, Take A Bath And Shower, клиентские отражения/вода/ветер, HHNR, вода/свет, вертолёт)."
 }
