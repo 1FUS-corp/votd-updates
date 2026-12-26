@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.39",
+    "version":  "7.40",
     "gameBuild":  "42.23.0",
     "modCount":  526,
     "workshopCount":  474,
-    "publishedAt":  "2026-12-26T17:06:27Z",
+    "publishedAt":  "2026-12-26T17:22:08Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.39/votd-update.zip",
-    "sha256":  "f28b52d22aa03bac2e1175e57d6a38e7ee4926bd99c19cafc5de3df6c28109c7",
-    "sizeBytes":  134891,
-    "notes":  "VOTD v7.39: 526 модов / 474 Workshop — в меню здоровья показывается только надетое бельё (трусы/бюстгальтер); TombAdultDetails убран, текстуры TombBodyTexNUDE + NUDE-neck fix, без нарисованного белья; лица и детали сохранены."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.40/votd-update.zip",
+    "sha256":  "7735ba270c69554c1dc6e0ae263768c3a6e0c11d3502e44b252dece59d6f204c",
+    "sizeBytes":  134779,
+    "notes":  "VOTD v7.40: 526 модов / 474 Workshop — без наготы: текстуры TombBodyTex + AddSlopFacesNeckFixTombBodyTex (бельё нарисовано на теле, без гениталий); TombAdultDetails, NUDE-текстуры и NUDE-neck fix убраны; лица и детали сохранены."
 }
