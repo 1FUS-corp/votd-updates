@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "serverName":  "ViewpointLean",
     "gameBuild":  "42.23.0",
-    "updatedAt":  "2026-12-26T17:06:21Z",
+    "updatedAt":  "2026-12-26T17:22:03Z",
     "source":  "server-ini",
     "sourceUrl":  "",
     "mods":  [
@@ -530,8 +530,8 @@
                  "JunnPiercing",
                  "SPNCCDetails",
                  "SPNCCDetailsHD",
-                 "TombBodyTexNUDE",
-                 "AddSlopFacesNeckFixTombBodyTexNUDE"
+                 "TombBodyTex",
+                 "AddSlopFacesNeckFixTombBodyTex"
              ],
     "workshopItems":  [
                           "3619862853",
@@ -1011,5 +1011,5 @@
                       ],
     "modCount":  526,
     "workshopCount":  474,
-    "profileHash":  "920a8d4fd8b16d13057340c63fe2ffd774edb89562e8006b0e50427c2cdd33ab"
+    "profileHash":  "f011b3d85955aecf398082c8c2f481e8a41e3fa12c233fb9c57732164af8b52a"
 }
