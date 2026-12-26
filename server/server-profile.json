@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "serverName":  "ViewpointLean",
     "gameBuild":  "42.23.0",
-    "updatedAt":  "2026-12-26T22:56:35Z",
+    "updatedAt":  "2026-12-26T23:29:16Z",
     "source":  "server-ini",
     "sourceUrl":  "",
     "mods":  [
@@ -325,7 +325,6 @@
                  "Video_Game_Consoles",
                  "w_animatedcanmodels",
                  "w_emptycanmodels",
-                 "YouAreHere1993",
                  "ZombsHaveCigs",
                  "AfterTheBeep",
                  "jbCivilDefenseSirens",
@@ -840,7 +839,6 @@
                           "2831786301",
                           "3392640262",
                           "3422869729",
-                          "3833987918",
                           "3692043319",
                           "3818840339",
                           "3750612709",
@@ -1029,7 +1027,7 @@
                           "3850569220",
                           "3592172476"
                       ],
-    "modCount":  537,
-    "workshopCount":  483,
-    "profileHash":  "50fc66ad1ea3a92ea0cc0dec3f2ee7396e5f6ffb028f5637f2a207b1e4a2d8f4"
+    "modCount":  536,
+    "workshopCount":  482,
+    "profileHash":  "d5565720ff3552d9bd65127918e2aa3533b1534543243fd4da36eb9ae320ef04"
 }
