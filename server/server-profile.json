@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "serverName":  "ViewpointLean",
     "gameBuild":  "42.23.0",
-    "updatedAt":  "2026-12-26T16:03:55Z",
+    "updatedAt":  "2026-12-26T16:30:54Z",
     "source":  "server-ini",
     "sourceUrl":  "",
     "mods":  [
@@ -526,7 +526,13 @@
                  "VVCViewpoint",
                  "VisibleVehicleCouplingB42",
                  "CJGunAttachments",
-                 "HHNR"
+                 "HHNR",
+                 "TombBodyCustom",
+                 "AddSlopFaces",
+                 "AddSlopFacesMale",
+                 "JunnPiercing",
+                 "SPNCCDetails",
+                 "SPNCCDetailsHD"
              ],
     "workshopItems":  [
                           "3619862853",
@@ -1002,9 +1008,10 @@
                           "3824354252",
                           "3807182783",
                           "3861327213",
-                          "3713005182"
+                          "3713005182",
+                          "3833801821"
                       ],
-    "modCount":  521,
-    "workshopCount":  474,
-    "profileHash":  "2066f9b0214402dd21995501ba1a9e976df0d14e12e564de8ad2d8011590121c"
+    "modCount":  527,
+    "workshopCount":  475,
+    "profileHash":  "c07745063728d275fb14cc662bf178c4d2eb7e4d94bd3af13628662d7d44bc10"
 }
