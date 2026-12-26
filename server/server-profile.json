@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "serverName":  "ViewpointLean",
     "gameBuild":  "42.23.0",
-    "updatedAt":  "2026-12-26T17:54:32Z",
+    "updatedAt":  "2026-12-26T22:56:35Z",
     "source":  "server-ini",
     "sourceUrl":  "",
     "mods":  [
@@ -531,7 +531,18 @@
                  "SPNCCDetails",
                  "SPNCCDetailsHD",
                  "TombBodyTexDOLL",
-                 "AddSlopFacesNeckFixTombBodyTexDOLL"
+                 "AddSlopFacesNeckFixTombBodyTexDOLL",
+                 "ProjectReflectionsNightly",
+                 "ReflectionEnabler",
+                 "ViewpointWindSway",
+                 "ViewpointDeepWater",
+                 "WaterPhysicality",
+                 "HotscoNewBody",
+                 "HotscoNewBodyEX",
+                 "HNBwithVOE",
+                 "HNBwithVGE",
+                 "ATakeABathAndShowerDepthMap",
+                 "TakeABathAndShowerNew"
              ],
     "workshopItems":  [
                           "3619862853",
@@ -1007,9 +1018,18 @@
                           "3861327213",
                           "3713005182",
                           "3810889791",
-                          "3833801821"
+                          "3833801821",
+                          "3835034413",
+                          "3682136459",
+                          "3823558761",
+                          "3829002754",
+                          "3827710289",
+                          "3834786169",
+                          "3834823670",
+                          "3850569220",
+                          "3592172476"
                       ],
-    "modCount":  526,
-    "workshopCount":  474,
-    "profileHash":  "e6a1384d24d7ee7b891684b1215aacd3ec74ebab4d5fe8b776b177ad4442dc42"
+    "modCount":  537,
+    "workshopCount":  483,
+    "profileHash":  "50fc66ad1ea3a92ea0cc0dec3f2ee7396e5f6ffb028f5637f2a207b1e4a2d8f4"
 }
