@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.37",
+    "version":  "7.38",
     "gameBuild":  "42.23.0",
-    "modCount":  527,
-    "workshopCount":  475,
-    "publishedAt":  "2026-12-26T16:31:00Z",
+    "modCount":  526,
+    "workshopCount":  474,
+    "publishedAt":  "2026-12-26T17:05:06Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.37/votd-update.zip",
-    "sha256":  "af3e3801fedd505491a0790392c694ea4a37dc1e30cbed004818235446f3ea6b",
-    "sizeBytes":  134612,
-    "notes":  "VOTD v7.37: 527 модов / 475 Workshop — возвращены лица и детали тела (TombBodyCustom, AddSlopFaces/Male, SPNCCDetails+HD, JunnPiercing); текстуры Tomb NUDE; остальное как в v7.36."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.38/votd-update.zip",
+    "sha256":  "4dad508e41ca8c7a121db1fbbc941d09ce6102747de7be31d83a5be04c9ea0d8",
+    "sizeBytes":  134654,
+    "notes":  "VOTD v7.38: 526 модов / 474 Workshop — нижнее бельё снова видно в меню здоровья: стандартные текстуры TombBodyTex + AddSlopFacesNeckFixTombBodyTex; NUDE-текстуры и TombAdultDetails убраны; лица и детали сохранены."
 }
