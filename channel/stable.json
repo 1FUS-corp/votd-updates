@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
     "channel":  "stable",
-    "version":  "7.41",
+    "version":  "7.42",
     "gameBuild":  "42.23.0",
-    "modCount":  526,
-    "workshopCount":  474,
-    "publishedAt":  "2026-12-26T17:54:38Z",
+    "modCount":  537,
+    "workshopCount":  483,
+    "publishedAt":  "2026-12-26T23:01:47Z",
     "packageName":  "votd-update.zip",
-    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.41/votd-update.zip",
-    "sha256":  "9a46ac08e4cf23b72fd8c0be8776ceb2bb83a2f0df4e5bdaa93dfd3c5576e425",
-    "sizeBytes":  134990,
-    "notes":  "VOTD v7.41: 526 модов / 474 Workshop — чистые текстуры без наготы и нарисованных заглушек: TombBodyTexDOLL + AddSlopFacesNeckFixTombBodyTexDOLL; надетое бельё отображается как есть; TombBodyTex, NUDE-текстуры и TombAdultDetails убраны; лица и детали сохранены."
+    "packageUrl":  "https://github.com/1FUS-corp/votd-updates/releases/download/v7.42/votd-update.zip",
+    "sha256":  "873c952bfa5801981106c725de0bbb3720d988b57819c96e542542728ce78ce3",
+    "sizeBytes":  136096,
+    "notes":  "VOTD v7.42: 537 модов / 483 Workshop — Hotsco\u0027s New Body + EX (слайдер размера груди 0–100, физика, Viewpoint; JAR HNBZombieBuddyMorph.jar одобрить в ZombieBuddy), HNBwithVOE + HNBwithVGE, Take A Bath And Shower (+DepthMap fix), клиентские ProjectReflectionsNightly/ReflectionEnabler, ViewpointWindSway, ViewpointDeepWater, WaterPhysicality. HNBBritaArmor не включён: требует BritasArmorPackB42released, который конфликтует со старым BritasArmorPackB42, нужным для ChapiEFLFixedBosses (EFL-боссы)."
 }
