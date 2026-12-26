@@ -2,7 +2,7 @@
     "schemaVersion":  1,
     "serverName":  "ViewpointLean",
     "gameBuild":  "42.23.0",
-    "updatedAt":  "2026-12-26T16:30:54Z",
+    "updatedAt":  "2026-12-26T17:06:21Z",
     "source":  "server-ini",
     "sourceUrl":  "",
     "mods":  [
@@ -517,11 +517,8 @@
                  "GanydeBielovzki\u0027s Frockin Shirts n Ties",
                  "SimpleUnarmedB42",
                  "TombRefit",
-                 "AddSlopFacesNeckFixTombBodyTexNUDE",
-                 "TombBodyTexNUDE",
                  "ReadableHottieZ",
                  "ReadableHottieZ_RU",
-                 "TombAdultDetails",
                  "SPNCC",
                  "VVCViewpoint",
                  "VisibleVehicleCouplingB42",
@@ -532,7 +529,9 @@
                  "AddSlopFacesMale",
                  "JunnPiercing",
                  "SPNCCDetails",
-                 "SPNCCDetailsHD"
+                 "SPNCCDetailsHD",
+                 "TombBodyTexNUDE",
+                 "AddSlopFacesNeckFixTombBodyTexNUDE"
              ],
     "workshopItems":  [
                           "3619862853",
@@ -1000,18 +999,17 @@
                           "3453676250",
                           "3845835846",
                           "3861963843",
-                          "3810889791",
                           "3831390901",
                           "3846224179",
-                          "3858976034",
                           "3414634809",
                           "3824354252",
                           "3807182783",
                           "3861327213",
                           "3713005182",
+                          "3810889791",
                           "3833801821"
                       ],
-    "modCount":  527,
-    "workshopCount":  475,
-    "profileHash":  "c07745063728d275fb14cc662bf178c4d2eb7e4d94bd3af13628662d7d44bc10"
+    "modCount":  526,
+    "workshopCount":  474,
+    "profileHash":  "920a8d4fd8b16d13057340c63fe2ffd774edb89562e8006b0e50427c2cdd33ab"
 }
